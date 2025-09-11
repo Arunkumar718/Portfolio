@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arunkumar V - Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a202c; /* Dark background - Gray 900 */
+            color: #e2e8f0; /* Light text - Gray 200 */
+            scroll-behavior: smooth; /* Smooth scrolling for anchor links */
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2.5rem; /* Increased margin */
+            font-size: 2.75rem; /* Larger text for titles */
+            font-weight: 800; /* Extra bold */
+            color: #f8fafc; /* Lighter text for titles - Slate 50 */
+            letter-spacing: -0.025em; /* Tighten letter spacing */
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -10px; /* Adjust as needed */
+            width: 70%; /* Longer underline */
+            height: 5px; /* Thicker underline */
+            background-color: #818cf8; /* Indigo 400 for dark theme */
+            border-radius: 9999px; /* Rounded corners for the underline */
+            box-shadow: 0 0 15px rgba(129, 140, 248, 0.6); /* Subtle glow */
+        }
+        /* Custom scroll-to-top button styles */
+        #scrollToTopBtn {
+            display: none; /* Hidden by default */
+            position: fixed; /* Fixed position */
+            bottom: 20px; /* Place at the bottom */
+            right: 20px; /* Place at the right */
+            z-index: 99; /* Ensure it's on top */
+            border: none; /* Remove borders */
+            outline: none; /* Remove outline */
+            background-color: #6366f1; /* Indigo 500 */
+            color: white; /* White text */
+            cursor: pointer; /* Add a mouse pointer on hover */
+            padding: 15px; /* Some padding */
+            border-radius: 50%; /* Rounded shape */
+            font-size: 1.5rem; /* Large icon */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Subtle shadow */
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        #scrollToTopBtn:hover {
+            background-color: #4f46e5; /* Darker indigo on hover */
+            transform: translateY(-3px); /* Slight lift on hover */
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <header class="bg-gradient-to-br from-gray-900 to-gray-700 text-white py-12 shadow-xl">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+            <div class="text-center md:text-left mb-6 md:mb-0">
+                <h1 class="text-5xl md:text-6xl font-extrabold mb-2 text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 to-purple-400 animate-pulse">Arunkumar V</h1>
+                <p class="text-xl md:text-2xl font-light text-gray-300">RTL Design And Verification Engineer</p>
+            </div>
+            <nav>
+                <ul class="flex flex-wrap justify-center space-x-6">
+                    <li><a href="#about" class="hover:text-indigo-300 transition duration-300 text-lg font-medium px-3 py-2 rounded-md hover:bg-gray-700">Profile</a></li>
+                    <li><a href="#skills" class="hover:text-indigo-300 transition duration-300 text-lg font-medium px-3 py-2 rounded-md hover:bg-gray-700">Skills</a></li>
+                    <li><a href="#experience" class="hover:text-indigo-300 transition duration-300 text-lg font-medium px-3 py-2 rounded-md hover:bg-gray-700">Experience</a></li>
+                    <li><a href="#projects" class="hover:text-indigo-300 transition duration-300 text-lg font-medium px-3 py-2 rounded-md hover:bg-gray-700">Projects</a></li>
+                    <li><a href="#courses" class="hover:text-indigo-300 transition duration-300 text-lg font-medium px-3 py-2 rounded-md hover:bg-gray-700">Courses</a></li>
+                    <li><a href="#contact" class="hover:text-indigo-300 transition duration-300 text-lg font-medium px-3 py-2 rounded-md hover:bg-gray-700">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section id="about" class="py-16 bg-gray-800 shadow-xl rounded-lg mx-4 md:mx-auto max-w-6xl mt-8 p-8 transform transition duration-500 hover:scale-[1.005] hover:shadow-2xl">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/3 mb-8 md:mb-0 md:mr-8 flex justify-center">
+                <img src="https://placehold.co/300x300/374151/d1d5db?text=Arunkumar+V" alt="Profile Picture" class="rounded-full shadow-2xl w-48 h-48 object-cover border-4 border-indigo-500 transform transition duration-500 hover:scale-105">
+            </div>
+            <div class="md:w-2/3 text-center md:text-left">
+                <h2 class="section-title">Profile</h2>
+                <p class="text-lg leading-relaxed mb-4 text-gray-300">
+                    Looking for a challenging role in VLSI/RTL design to apply and enhance my skills in digital design, verification, and FPGA/ASIC development, while contributing to innovative semiconductor solutions.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section id="skills" class="py-16 bg-gray-900 mx-4 md:mx-auto max-w-6xl mt-8 p-8 rounded-lg shadow-xl transform transition duration-500 hover:scale-[1.005] hover:shadow-2xl">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="section-title">Skills & Education</h2>
+            <div class="flex flex-wrap justify-center gap-6 mt-8">
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 hover:scale-105 border border-gray-600">
+                    <div class="text-indigo-400 mb-3">
+                        <svg class="w-8 h-8 mx-auto" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zM9 6a1 1 0 012 0v4a1 1 0 11-2 0V6zm1 10a1 1 0 100-2 1 1 0 000 2z"></path></svg>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-2 text-indigo-400">Technical Skills</h3>
+                    <ul class="list-disc list-inside text-left text-gray-300">
+                        <li>Verilog, System Verilog, UVM, Python</li>
+                        <li>STA, Digital Electronics</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 hover:scale-105 border border-gray-600">
+                    <div class="text-indigo-400 mb-3">
+                        <svg class="w-8 h-8 mx-auto" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M12.316 3.051A1 1 0 0113 2v2.586a1 1 0 01.293.707l.647 1.293a1 1 0 01-.171 1.051l-1.586 1.586a1 1 0 01-1.414 0l-1.586-1.586a1 1 0 01-.171-1.051l.647-1.293A1 1 0 019 4.586V2a1 1 0 011.684-.949l1.5 1.5zM10 18a8 8 0 100-16 8 8 0 000 16zM6 9a1 1 0 011 1v4a1 1 0 11-2 0v-4a1 1 0 011-1zm4 0a1 1 0 011 1v4a1 1 0 11-2 0v-4a1 1 0 011-1zm4 0a1 1 0 011 1v4a1 1 0 11-2 0v-4a1 1 0 011-1z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-2 text-indigo-400">Tools</h3>
+                    <ul class="list-disc list-inside text-left text-gray-300">
+                        <li>LTSpice, ModelSim</li>
+                        <li>Quartus Prime, Xilinx Vivado</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 hover:scale-105 border border-gray-600">
+                    <div class="text-indigo-400 mb-3">
+                        <svg class="w-8 h-8 mx-auto" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm-1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2 2a1 1 0 001.414-1.414L11.414 10H14a1 1 0 000-2h-3.586l-1.293-1.293A1 1 0 009 6z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-2 text-indigo-400">Education</h3>
+                    <ul class="list-disc list-inside text-left text-gray-300">
+                        <li>B.E in Electronics and Communication Engineering - PET Engineering College (GPA: 8.0)</li>
+                        <li>XII - st.John's Hr.Sec. School (GPA: 93)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="experience" class="py-16 bg-gray-800 mx-4 md:mx-auto max-w-6xl mt-8 p-8 rounded-lg shadow-xl transform transition duration-500 hover:scale-[1.005] hover:shadow-2xl">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="section-title">Experience</h2>
+            <div class="bg-gray-700 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 hover:scale-105 border border-gray-600">
+                <div class="flex items-center justify-between mb-2">
+                    <h3 class="text-2xl font-semibold text-indigo-400">Verilog Training Intern</h3>
+                    <span class="text-gray-400 text-sm">Aug '24 - Aug '24</span>
+                </div>
+                <p class="text-gray-300 mb-4 text-left">Maxvy Pvt Ltd, Tirunelveli</p>
+                <ul class="list-disc list-inside text-left text-gray-300">
+                    <li>Learned and practiced digital design concepts using Verilog HDL.</li>
+                    <li>Developed and simulated combinational and sequential circuits.</li>
+                    <li>Acquired hands-on experience in hardware description languages and digital system design workflows.</li>
+                    <li>Executed small-scale RTL projects to strengthen design and verification skills.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="py-16 bg-gray-900 mx-4 md:mx-auto max-w-6xl mt-8 p-8 rounded-lg shadow-xl transform transition duration-500 hover:scale-[1.005] hover:shadow-2xl">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="section-title">Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 hover:scale-105 border border-gray-600">
+                    <img src="https://placehold.co/400x250/4b5563/d1d5db?text=Traffic+Light+Controller" alt="Traffic Light Controller" class="rounded-lg mb-4 w-full h-48 object-cover shadow-md">
+                    <h3 class="text-2xl font-semibold mb-2 text-indigo-400">Traffic Light Controller</h3>
+                    <p class="text-gray-300 mb-4">Designed and implemented a finite state machine (FSM) to control traffic lights at multiple intersections.</p>
+                    <ul class="list-disc list-inside text-left text-gray-300 mb-4">
+                        <li>Simulated and verified functionality using a testbench with clock, reset, and state timing counters.</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 hover:scale-105 border border-gray-600">
+                    <img src="https://placehold.co/400x250/4b5563/d1d5db?text=APB+Slave+Memory" alt="APB Slave Memory" class="rounded-lg mb-4 w-full h-48 object-cover shadow-md">
+                    <h3 class="text-2xl font-semibold mb-2 text-indigo-400">APB Protocol-based Slave Memory Design</h3>
+                    <p class="text-gray-300 mb-4">Created a simplified APB slave memory module in Verilog using a finite state machine (Idle, Setup, Access).</p>
+                    <ul class="list-disc list-inside text-left text-gray-300 mb-4">
+                        <li>Enhanced a testbench with tasks to simulate read/write transactions.</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 hover:scale-105 border border-gray-600">
+                    <img src="https://placehold.co/400x250/4b5563/d1d5db?text=UART+Design" alt="UART Design" class="rounded-lg mb-4 w-full h-48 object-cover shadow-md">
+                    <h3 class="text-2xl font-semibold mb-2 text-indigo-400">UART Transmitter-Receiver Design</h3>
+                    <p class="text-gray-300 mb-4">Implemented and verified a UART communication module in System Verilog using a layered testbench.</p>
+                    <ul class="list-disc list-inside text-left text-gray-300 mb-4">
+                        <li>Developed stimulus to transmit characters and ensured accurate end-to-end data transfer through self-checking verification mechanisms.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="courses" class="py-16 bg-gray-800 mx-4 md:mx-auto max-w-6xl mt-8 p-8 rounded-lg shadow-xl transform transition duration-500 hover:scale-[1.005] hover:shadow-2xl">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="section-title">Courses & Certifications</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8 text-left">
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 hover:scale-105 border border-gray-600">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-400">Technical Courses</h3>
+                    <ul class="list-disc list-inside text-gray-300 space-y-4">
+                        <li>
+                            Analog IC Design: Hands-on experience in designing and simulating common source amplifiers using LTspice.
+                        </li>
+                        <li>
+                            VLSI Digital Design - Chip Design and Verilog Programming (Infosys Springboard): Completed online modules covering MOSFET basics, digital logic design, and Verilog programming (operators, modules, event-driven constructs, looping).
+                        </li>
+                        <li>
+                            Altera® FPGA Designer Learning Plan: Covered modules on FPGA architecture, Quartus® Prime software, and Verilog HDL basics.
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 hover:scale-105 border border-gray-600">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-400">Certificates</h3>
+                    <ul class="list-disc list-inside text-gray-300 space-y-4">
+                        <li>
+                            VLSI System-on-Chip Design (Maven Silicon): Covered ASIC vs FPGA, VLSI design flow (Specification to GDS-II), and an overview of AMBA protocols (AHB, AXI, APB).
+                        </li>
+                        <li>
+                            Python Course (GeeksforGeeks): Completed a 3-week course covering Python basics, loops, functions, and object-oriented programming (2025).
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="py-16 bg-gray-900 mx-4 md:mx-auto max-w-6xl mt-8 p-8 rounded-lg shadow-xl transform transition duration-500 hover:scale-[1.005] hover:shadow-2xl">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="section-title">Contact Me</h2>
+            <p class="text-lg leading-relaxed mb-8 text-gray-300">
+                You can reach out to me via email or phone.
+            </p>
+            <div class="mt-8 text-gray-400 flex flex-wrap justify-center gap-6">
+                <a href="mailto:arun.kumar.v2530@gmail.com" class="text-indigo-400 hover:underline flex items-center transition duration-300 hover:text-indigo-300">
+                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
+                    arun.kumar.v2530@gmail.com
+                </a>
+                <a href="tel:9345243696" class="text-indigo-400 hover:underline flex items-center transition duration-300 hover:text-indigo-300">
+                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 3a1 1 0 011-1h3.5a1 1 0 011 1v1.5a1 1 0 01-1 1h-1a1 1 0 00-1 1v1a1 1 0 001 1h1.5a1 1 0 011 1v3.5a1 1 0 01-1 1h-1a1 1 0 00-1 1v1a1 1 0 001 1h3.5a1 1 0 011 1v1.5a1 1 0 01-1 1h-3.5a3 3 0 01-3-3V6a3 3 0 013-3z"></path></svg>
+                    9345243696
+                </a>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-gray-950 text-white py-8 mt-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Arunkumar V. All rights reserved.</p>
+        </div>
+    </footer>
+    <button id="scrollToTopBtn" title="Go to top">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd"></path></svg>
+    </button>
+    <script>
+        // Get the button
+        let scrollToTopBtn = document.getElementById("scrollToTopBtn");
+        // When the user scrolls down 20px from the top of the document, show the button
+        window.onscroll = function() {scrollFunction()};
+        function scrollFunction() {
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                scrollToTopBtn.style.display = "block";
+            } else {
+                scrollToTopBtn.style.display = "none";
+            }
+        }
+        // When the user clicks on the button, scroll to the top of the document
+        scrollToTopBtn.addEventListener("click", function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
